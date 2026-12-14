@@ -1,3 +1,8 @@
+---
+name: game-making-workflow
+description: Ten-step game-making workflow for AI agents. Use when building or shipping a game.
+---
+
 # 做游戏十步流程
 
 当主控 Agent 被要求做一款游戏（新作、复刻、大改版、平台上架）时，必须按本流程十步执行，缺一不交。所有子 Agent、编码工人、设计工人的产出都受本流程约束，主控负责逐条核对兜底。
